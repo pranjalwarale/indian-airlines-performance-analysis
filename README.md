@@ -11,7 +11,7 @@ The objective is to translate operational data into meaningful business insights
 
 ## Dashboard Preview
 
-![Indian Airlines Performance Dashboard](images/airline-performance-dashboard.png)
+![Indian Airlines Performance Dashboard]https://github.com/pranjalwarale/indian-airlines-performance-analysis/blob/main/Airline/airline-performance-dashboard.png
 
 
 ## 2. Business Context
