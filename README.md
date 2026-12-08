@@ -98,7 +98,7 @@ The report combines comparative, time-series and contribution-based visualisatio
 
 ### 6.1 Customer Satisfaction Ranking
 
-![Customer Satisfaction Ranking](images/customer-satisfaction-ranking.png) 
+![Customer Satisfaction Ranking](Airline/customer-satisfaction-ranking.png)
 
 A ranking visual compares average customer ratings across airlines.
 
@@ -108,7 +108,7 @@ A ranking visual compares average customer ratings across airlines.
 
 ### 6.2 Passenger Volume by Airline
 
-![Passenger Volume by Airline](images/passenger-volume-by-airline.png)
+![Passenger Volume by Airline](Airline/passenger-volume-by-airline.png)
 
 A clustered column chart compares the total number of passengers carried by each airline.
 
@@ -118,7 +118,7 @@ A clustered column chart compares the total number of passengers carried by each
 
 ### 6.3 Monthly Passenger Demand Trend
 
-![Monthly Passenger Demand](images/monthly-passenger-demand.png)
+![Monthly Passenger Demand](Airline/monthly-passenger-demand.png)
 
 A time-series visual tracks passenger volume across different time periods.
 
@@ -135,7 +135,7 @@ The report incorporates date hierarchy functionality, enabling analysis at yearl
 
 ### 6.4 Estimated Profit Contribution by Airline
 
-![Estimated Profit Contribution](images/estimated-profit-contribution.png)
+![Estimated Profit Contribution](Airline/estimated-profit-contribution.png)
 
 A donut chart presents the distribution of estimated profit across airlines.
 
