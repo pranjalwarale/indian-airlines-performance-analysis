@@ -9,6 +9,11 @@ The project brings together flight-level operational data and airline reference 
 
 The objective is to translate operational data into meaningful business insights that can support performance monitoring, resource planning and data-informed decision-making.
 
+## Dashboard Preview
+
+![Indian Airlines Performance Dashboard](images/airline-performance-dashboard.png)
+
+
 ## 2. Business Context
 
 Airline operators need to monitor several performance dimensions simultaneously. Passenger volume alone does not provide a complete picture of performance: customer satisfaction, seat capacity, fuel efficiency and estimated profit contribution also provide important perspectives.
@@ -93,6 +98,8 @@ The report combines comparative, time-series and contribution-based visualisatio
 
 ### 6.1 Customer Satisfaction Ranking
 
+![Customer Satisfaction Ranking](images/customer-satisfaction-ranking.png) 
+
 A ranking visual compares average customer ratings across airlines.
 
 **Finding:** Air India records the highest average customer rating in the analysis, followed by IndiGo. SpiceJet records the lowest average rating.
@@ -101,6 +108,8 @@ A ranking visual compares average customer ratings across airlines.
 
 ### 6.2 Passenger Volume by Airline
 
+![Passenger Volume by Airline](images/passenger-volume-by-airline.png)
+
 A clustered column chart compares the total number of passengers carried by each airline.
 
 **Finding:** IndiGo records the highest passenger volume, followed by Air India. Star Air records the lowest passenger volume in the comparison.
@@ -108,6 +117,8 @@ A clustered column chart compares the total number of passengers carried by each
 **Business implication:** Passenger volume helps identify airlines with stronger passenger activity. It can be examined alongside capacity, customer satisfaction and estimated profitability for a more complete performance assessment.
 
 ### 6.3 Monthly Passenger Demand Trend
+
+![Monthly Passenger Demand](images/monthly-passenger-demand.png)
 
 A time-series visual tracks passenger volume across different time periods.
 
@@ -123,6 +134,8 @@ The report incorporates date hierarchy functionality, enabling analysis at yearl
 **Business implication:** Understanding seasonal and quarterly demand patterns can support capacity planning, scheduling and resource allocation.
 
 ### 6.4 Estimated Profit Contribution by Airline
+
+![Estimated Profit Contribution](images/estimated-profit-contribution.png)
 
 A donut chart presents the distribution of estimated profit across airlines.
 
